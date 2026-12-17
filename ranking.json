@@ -7,11 +7,11 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.2537,
+    "full_sharpe":0.2761,
     "full_max_dd":-0.265085,
-    "oos_sharpe":1.2311,
+    "oos_sharpe":1.2773,
     "oos_max_dd":-0.087809,
-    "oos_cagr":0.157729
+    "oos_cagr":0.164808
   },
   {
     "asset":"IMOEXF",
@@ -21,11 +21,11 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.2491,
+    "full_sharpe":0.271,
     "full_max_dd":-0.234538,
-    "oos_sharpe":1.1243,
+    "oos_sharpe":1.169,
     "oos_max_dd":-0.085919,
-    "oos_cagr":0.122867
+    "oos_cagr":0.128572
   },
   {
     "asset":"IMOEXF",
@@ -35,11 +35,11 @@
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":0.2797,
+    "full_sharpe":0.3012,
     "full_max_dd":-0.191446,
-    "oos_sharpe":1.1184,
+    "oos_sharpe":1.163,
     "oos_max_dd":-0.069409,
-    "oos_cagr":0.09786
+    "oos_cagr":0.102325
   },
   {
     "asset":"IMOEXF",
@@ -49,25 +49,11 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.0394,
+    "full_sharpe":0.0593,
     "full_max_dd":-0.452141,
-    "oos_sharpe":1.1039,
+    "oos_sharpe":1.1527,
     "oos_max_dd":-0.190604,
-    "oos_cagr":0.24992
-  },
-  {
-    "asset":"IMOEXF",
-    "family":"momentum",
-    "params":{
-      "lookback":40,
-      "vol_target":0.12,
-      "cost_bp":8
-    },
-    "full_sharpe":0.104,
-    "full_max_dd":-0.274006,
-    "oos_sharpe":1.0766,
-    "oos_max_dd":-0.071572,
-    "oos_cagr":0.135603
+    "oos_cagr":0.26417
   },
   {
     "asset":"IMOEXF",
@@ -77,11 +63,25 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.4124,
+    "full_sharpe":0.4345,
     "full_max_dd":-0.207875,
-    "oos_sharpe":1.0486,
+    "oos_sharpe":1.1491,
     "oos_max_dd":-0.110605,
-    "oos_cagr":0.131217
+    "oos_cagr":0.145796
+  },
+  {
+    "asset":"IMOEXF",
+    "family":"momentum",
+    "params":{
+      "lookback":40,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":0.1267,
+    "full_max_dd":-0.274006,
+    "oos_sharpe":1.1231,
+    "oos_max_dd":-0.071572,
+    "oos_cagr":0.142547
   },
   {
     "asset":"IMOEXF",
@@ -91,11 +91,11 @@
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":0.3972,
+    "full_sharpe":0.4183,
     "full_max_dd":-0.142907,
-    "oos_sharpe":1.0199,
+    "oos_sharpe":1.1171,
     "oos_max_dd":-0.074889,
-    "oos_cagr":0.088198
+    "oos_cagr":0.097562
   },
   {
     "asset":"IMOEXF",
@@ -105,11 +105,11 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.4043,
+    "full_sharpe":0.4258,
     "full_max_dd":-0.175913,
-    "oos_sharpe":1.0169,
+    "oos_sharpe":1.1144,
     "oos_max_dd":-0.092888,
-    "oos_cagr":0.10951
+    "oos_cagr":0.12145
   },
   {
     "asset":"IMOEXF",
@@ -119,11 +119,11 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.0938,
+    "full_sharpe":0.1159,
     "full_max_dd":-0.240411,
-    "oos_sharpe":0.9998,
+    "oos_sharpe":1.0448,
     "oos_max_dd":-0.070085,
-    "oos_cagr":0.107858
+    "oos_cagr":0.113488
   },
   {
     "asset":"IMOEXF",
@@ -133,53 +133,11 @@
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":0.0947,
+    "full_sharpe":0.1164,
     "full_max_dd":-0.196613,
-    "oos_sharpe":0.9912,
+    "oos_sharpe":1.036,
     "oos_max_dd":-0.056775,
-    "oos_cagr":0.085809
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":20,
-      "vol_target":0.08,
-      "cost_bp":8
-    },
-    "full_sharpe":1.1192,
-    "full_max_dd":-0.128618,
-    "oos_sharpe":0.9905,
-    "oos_max_dd":-0.06707,
-    "oos_cagr":0.083364
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":20,
-      "vol_target":0.1,
-      "cost_bp":8
-    },
-    "full_sharpe":1.0979,
-    "full_max_dd":-0.145771,
-    "oos_sharpe":0.9108,
-    "oos_max_dd":-0.081316,
-    "oos_cagr":0.092994
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":20,
-      "vol_target":0.12,
-      "cost_bp":8
-    },
-    "full_sharpe":1.0657,
-    "full_max_dd":-0.166406,
-    "oos_sharpe":0.8812,
-    "oos_max_dd":-0.092324,
-    "oos_cagr":0.102977
+    "oos_cagr":0.090225
   },
   {
     "asset":"IMOEXF",
@@ -188,39 +146,11 @@
       "window":20,
       "cost_bp":8
     },
-    "full_sharpe":0.9052,
+    "full_sharpe":0.9242,
     "full_max_dd":-0.246166,
-    "oos_sharpe":0.8676,
+    "oos_sharpe":0.9545,
     "oos_max_dd":-0.246166,
-    "oos_cagr":0.185004
-  },
-  {
-    "asset":"IMOEXF",
-    "family":"momentum",
-    "params":{
-      "lookback":40,
-      "vol_target":null,
-      "cost_bp":8
-    },
-    "full_sharpe":0.0416,
-    "full_max_dd":-0.405514,
-    "oos_sharpe":0.8505,
-    "oos_max_dd":-0.16141,
-    "oos_cagr":0.180419
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":20,
-      "vol_target":null,
-      "cost_bp":8
-    },
-    "full_sharpe":0.7501,
-    "full_max_dd":-0.270903,
-    "oos_sharpe":0.8429,
-    "oos_max_dd":-0.104047,
-    "oos_cagr":0.110786
+    "oos_cagr":0.208645
   },
   {
     "asset":"IMOEXF",
@@ -230,11 +160,39 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.8815,
+    "full_sharpe":0.903,
     "full_max_dd":-0.125321,
-    "oos_sharpe":0.8404,
+    "oos_sharpe":0.9408,
     "oos_max_dd":-0.124309,
-    "oos_cagr":0.102656
+    "oos_cagr":0.116867
+  },
+  {
+    "asset":"IMOEXF",
+    "family":"momentum",
+    "params":{
+      "lookback":40,
+      "vol_target":null,
+      "cost_bp":8
+    },
+    "full_sharpe":0.0616,
+    "full_max_dd":-0.405514,
+    "oos_sharpe":0.8998,
+    "oos_max_dd":-0.16141,
+    "oos_cagr":0.193877
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":20,
+      "vol_target":0.08,
+      "cost_bp":8
+    },
+    "full_sharpe":1.1092,
+    "full_max_dd":-0.128618,
+    "oos_sharpe":0.8904,
+    "oos_max_dd":-0.06707,
+    "oos_cagr":0.074069
   },
   {
     "asset":"IMOEXF",
@@ -244,11 +202,11 @@
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":0.8637,
+    "full_sharpe":0.8843,
     "full_max_dd":-0.089908,
-    "oos_sharpe":0.7917,
+    "oos_sharpe":0.8887,
     "oos_max_dd":-0.084353,
-    "oos_cagr":0.067289
+    "oos_cagr":0.076472
   },
   {
     "asset":"IMOEXF",
@@ -258,11 +216,11 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.8623,
+    "full_sharpe":0.8833,
     "full_max_dd":-0.111907,
-    "oos_sharpe":0.7881,
+    "oos_sharpe":0.8854,
     "oos_max_dd":-0.104512,
-    "oos_cagr":0.082912
+    "oos_cagr":0.094566
   },
   {
     "asset":"IMOEXF",
@@ -272,25 +230,53 @@
       "slow":40,
       "cost_bp":8
     },
-    "full_sharpe":0.3769,
+    "full_sharpe":0.3964,
     "full_max_dd":-0.280125,
-    "oos_sharpe":0.7847,
+    "oos_sharpe":0.8341,
     "oos_max_dd":-0.249145,
-    "oos_cagr":0.162958
+    "oos_cagr":0.176217
   },
   {
     "asset":"USDRUBF",
     "family":"momentum",
     "params":{
-      "lookback":30,
-      "vol_target":0.08,
+      "lookback":20,
+      "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":1.4449,
-    "full_max_dd":-0.113629,
-    "oos_sharpe":0.6827,
-    "oos_max_dd":-0.095929,
-    "oos_cagr":0.055409
+    "full_sharpe":1.0897,
+    "full_max_dd":-0.145771,
+    "oos_sharpe":0.8141,
+    "oos_max_dd":-0.081316,
+    "oos_cagr":0.081876
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":20,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":1.0584,
+    "full_max_dd":-0.166406,
+    "oos_sharpe":0.7923,
+    "oos_max_dd":-0.092324,
+    "oos_cagr":0.091113
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":20,
+      "vol_target":null,
+      "cost_bp":8
+    },
+    "full_sharpe":0.7448,
+    "full_max_dd":-0.270903,
+    "oos_sharpe":0.7643,
+    "oos_max_dd":-0.104047,
+    "oos_cagr":0.098838
   },
   {
     "asset":"IMOEXF",
@@ -300,53 +286,11 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":-0.0874,
+    "full_sharpe":-0.0643,
     "full_max_dd":-0.307582,
-    "oos_sharpe":0.6641,
+    "oos_sharpe":0.7113,
     "oos_max_dd":-0.084705,
-    "oos_cagr":0.078443
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":30,
-      "vol_target":0.12,
-      "cost_bp":8
-    },
-    "full_sharpe":1.4249,
-    "full_max_dd":-0.143014,
-    "oos_sharpe":0.6474,
-    "oos_max_dd":-0.125412,
-    "oos_cagr":0.072373
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":30,
-      "vol_target":0.1,
-      "cost_bp":8
-    },
-    "full_sharpe":1.4293,
-    "full_max_dd":-0.130662,
-    "oos_sharpe":0.6281,
-    "oos_max_dd":-0.11685,
-    "oos_cagr":0.061247
-  },
-  {
-    "asset":"CNYRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":20,
-      "vol_target":0.08,
-      "cost_bp":8
-    },
-    "full_sharpe":1.1577,
-    "full_max_dd":-0.106829,
-    "oos_sharpe":0.623,
-    "oos_max_dd":-0.074511,
-    "oos_cagr":0.050968
+    "oos_cagr":0.085037
   },
   {
     "asset":"IMOEXF",
@@ -356,39 +300,11 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.0674,
+    "full_sharpe":0.0871,
     "full_max_dd":-0.420619,
-    "oos_sharpe":0.6186,
+    "oos_sharpe":0.6981,
     "oos_max_dd":-0.269121,
-    "oos_cagr":0.120651
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":30,
-      "vol_target":null,
-      "cost_bp":8
-    },
-    "full_sharpe":1.0794,
-    "full_max_dd":-0.191932,
-    "oos_sharpe":0.596,
-    "oos_max_dd":-0.13751,
-    "oos_cagr":0.074039
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":25,
-      "vol_target":0.08,
-      "cost_bp":8
-    },
-    "full_sharpe":0.9806,
-    "full_max_dd":-0.097559,
-    "oos_sharpe":0.5914,
-    "oos_max_dd":-0.07025,
-    "oos_cagr":0.047345
+    "oos_cagr":0.141058
   },
   {
     "asset":"IMOEXF",
@@ -398,67 +314,11 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":-0.1093,
+    "full_sharpe":-0.0867,
     "full_max_dd":-0.271795,
-    "oos_sharpe":0.5771,
+    "oos_sharpe":0.6228,
     "oos_max_dd":-0.083919,
-    "oos_cagr":0.058335
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":25,
-      "vol_target":0.1,
-      "cost_bp":8
-    },
-    "full_sharpe":0.9628,
-    "full_max_dd":-0.111952,
-    "oos_sharpe":0.5702,
-    "oos_max_dd":-0.085371,
-    "oos_cagr":0.054948
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"sma",
-    "params":{
-      "fast":10,
-      "slow":40,
-      "cost_bp":8
-    },
-    "full_sharpe":0.5209,
-    "full_max_dd":-0.334074,
-    "oos_sharpe":0.5691,
-    "oos_max_dd":-0.102878,
-    "oos_cagr":0.070035
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":25,
-      "vol_target":0.12,
-      "cost_bp":8
-    },
-    "full_sharpe":0.9507,
-    "full_max_dd":-0.124963,
-    "oos_sharpe":0.5684,
-    "oos_max_dd":-0.096831,
-    "oos_cagr":0.062369
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":40,
-      "vol_target":0.08,
-      "cost_bp":8
-    },
-    "full_sharpe":1.1598,
-    "full_max_dd":-0.105517,
-    "oos_sharpe":0.5634,
-    "oos_max_dd":-0.072397,
-    "oos_cagr":0.044895
+    "oos_cagr":0.063712
   },
   {
     "asset":"IMOEXF",
@@ -468,38 +328,11 @@
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":-0.1012,
+    "full_sharpe":-0.079,
     "full_max_dd":-0.224132,
-    "oos_sharpe":0.5579,
+    "oos_sharpe":0.6035,
     "oos_max_dd":-0.069513,
-    "oos_cagr":0.04576
-  },
-  {
-    "asset":"CNYRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":20,
-      "vol_target":0.1,
-      "cost_bp":8
-    },
-    "full_sharpe":1.1521,
-    "full_max_dd":-0.120445,
-    "oos_sharpe":0.5573,
-    "oos_max_dd":-0.090962,
-    "oos_cagr":0.054269
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"donchian",
-    "params":{
-      "window":20,
-      "cost_bp":8
-    },
-    "full_sharpe":0.5869,
-    "full_max_dd":-0.293313,
-    "oos_sharpe":0.5476,
-    "oos_max_dd":-0.08886,
-    "oos_cagr":0.067095
+    "oos_cagr":0.050013
   },
   {
     "asset":"IMOEXF",
@@ -509,11 +342,11 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.9055,
+    "full_sharpe":0.9271,
     "full_max_dd":-0.142075,
-    "oos_sharpe":0.5416,
+    "oos_sharpe":0.5891,
     "oos_max_dd":-0.142075,
-    "oos_cagr":0.06205
+    "oos_cagr":0.068544
   },
   {
     "asset":"IMOEXF",
@@ -523,67 +356,39 @@
       "slow":80,
       "cost_bp":8
     },
-    "full_sharpe":-0.0958,
+    "full_sharpe":-0.0756,
     "full_max_dd":-0.385692,
-    "oos_sharpe":0.5347,
+    "oos_sharpe":0.5845,
     "oos_max_dd":-0.209027,
-    "oos_cagr":0.099804
+    "oos_cagr":0.112343
   },
   {
     "asset":"USDRUBF",
     "family":"momentum",
     "params":{
-      "lookback":40,
-      "vol_target":0.12,
+      "lookback":30,
+      "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":1.1328,
-    "full_max_dd":-0.150859,
-    "oos_sharpe":0.5339,
-    "oos_max_dd":-0.10248,
-    "oos_cagr":0.058054
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":40,
-      "vol_target":0.1,
-      "cost_bp":8
-    },
-    "full_sharpe":1.1432,
-    "full_max_dd":-0.130517,
-    "oos_sharpe":0.5253,
-    "oos_max_dd":-0.089217,
-    "oos_cagr":0.050104
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":25,
-      "vol_target":null,
-      "cost_bp":8
-    },
-    "full_sharpe":0.6824,
-    "full_max_dd":-0.238884,
-    "oos_sharpe":0.5199,
-    "oos_max_dd":-0.106022,
-    "oos_cagr":0.063066
+    "full_sharpe":1.4347,
+    "full_max_dd":-0.113629,
+    "oos_sharpe":0.5815,
+    "oos_max_dd":-0.095929,
+    "oos_cagr":0.046354
   },
   {
     "asset":"CNYRUBF",
     "family":"momentum",
     "params":{
       "lookback":20,
-      "vol_target":0.12,
+      "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":1.1294,
-    "full_max_dd":-0.1295,
-    "oos_sharpe":0.5167,
-    "oos_max_dd":-0.107356,
-    "oos_cagr":0.056947
+    "full_sharpe":1.1513,
+    "full_max_dd":-0.106829,
+    "oos_sharpe":0.5689,
+    "oos_max_dd":-0.074511,
+    "oos_cagr":0.046096
   },
   {
     "asset":"IMOEXF",
@@ -593,11 +398,25 @@
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":0.922,
+    "full_sharpe":0.9426,
     "full_max_dd":-0.09686,
-    "oos_sharpe":0.5124,
+    "oos_sharpe":0.5581,
     "oos_max_dd":-0.09686,
-    "oos_cagr":0.041661
+    "oos_cagr":0.045898
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":30,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":1.4174,
+    "full_max_dd":-0.143014,
+    "oos_sharpe":0.5576,
+    "oos_max_dd":-0.125412,
+    "oos_cagr":0.060838
   },
   {
     "asset":"IMOEXF",
@@ -607,95 +426,150 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.9026,
+    "full_sharpe":0.9236,
     "full_max_dd":-0.119727,
-    "oos_sharpe":0.5081,
+    "oos_sharpe":0.5539,
     "oos_max_dd":-0.119727,
-    "oos_cagr":0.050509
+    "oos_cagr":0.055846
   },
   {
     "asset":"USDRUBF",
     "family":"momentum",
     "params":{
-      "lookback":40,
+      "lookback":30,
+      "vol_target":0.1,
+      "cost_bp":8
+    },
+    "full_sharpe":1.4208,
+    "full_max_dd":-0.130662,
+    "oos_sharpe":0.5302,
+    "oos_max_dd":-0.11685,
+    "oos_cagr":0.050452
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":30,
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.6567,
-    "full_max_dd":-0.328241,
-    "oos_sharpe":0.4577,
-    "oos_max_dd":-0.113747,
-    "oos_cagr":0.054181
+    "full_sharpe":1.0739,
+    "full_max_dd":-0.191932,
+    "oos_sharpe":0.5168,
+    "oos_max_dd":-0.13751,
+    "oos_cagr":0.062486
   },
   {
     "asset":"USDRUBF",
-    "family":"momentum",
+    "family":"donchian",
     "params":{
-      "lookback":15,
-      "vol_target":0.08,
+      "window":20,
       "cost_bp":8
     },
-    "full_sharpe":0.6846,
-    "full_max_dd":-0.152499,
-    "oos_sharpe":0.4452,
-    "oos_max_dd":-0.095666,
-    "oos_cagr":0.034733
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":15,
-      "vol_target":null,
-      "cost_bp":8
-    },
-    "full_sharpe":0.1469,
-    "full_max_dd":-0.362301,
-    "oos_sharpe":0.4303,
-    "oos_max_dd":-0.144544,
-    "oos_cagr":0.050508
+    "full_sharpe":0.5916,
+    "full_max_dd":-0.293313,
+    "oos_sharpe":0.5167,
+    "oos_max_dd":-0.08886,
+    "oos_cagr":0.062567
   },
   {
     "asset":"CNYRUBF",
     "family":"momentum",
     "params":{
       "lookback":20,
-      "vol_target":null,
-      "cost_bp":8
-    },
-    "full_sharpe":0.9393,
-    "full_max_dd":-0.165655,
-    "oos_sharpe":0.4159,
-    "oos_max_dd":-0.122505,
-    "oos_cagr":0.050391
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":15,
-      "vol_target":0.12,
-      "cost_bp":8
-    },
-    "full_sharpe":0.6452,
-    "full_max_dd":-0.190847,
-    "oos_sharpe":0.4112,
-    "oos_max_dd":-0.131462,
-    "oos_cagr":0.042922
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":15,
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.6816,
-    "full_max_dd":-0.171696,
-    "oos_sharpe":0.4094,
-    "oos_max_dd":-0.117051,
-    "oos_cagr":0.037807
+    "full_sharpe":1.1468,
+    "full_max_dd":-0.120445,
+    "oos_sharpe":0.5055,
+    "oos_max_dd":-0.090962,
+    "oos_cagr":0.048547
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"sma",
+    "params":{
+      "fast":10,
+      "slow":40,
+      "cost_bp":8
+    },
+    "full_sharpe":0.5156,
+    "full_max_dd":-0.334074,
+    "oos_sharpe":0.4978,
+    "oos_max_dd":-0.102878,
+    "oos_cagr":0.059718
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":25,
+      "vol_target":0.08,
+      "cost_bp":8
+    },
+    "full_sharpe":0.9707,
+    "full_max_dd":-0.097559,
+    "oos_sharpe":0.4901,
+    "oos_max_dd":-0.07025,
+    "oos_cagr":0.038359
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":25,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":0.9435,
+    "full_max_dd":-0.124963,
+    "oos_sharpe":0.4783,
+    "oos_max_dd":-0.096831,
+    "oos_cagr":0.050941
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":25,
+      "vol_target":0.1,
+      "cost_bp":8
+    },
+    "full_sharpe":0.9546,
+    "full_max_dd":-0.111952,
+    "oos_sharpe":0.4722,
+    "oos_max_dd":-0.085371,
+    "oos_cagr":0.044218
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":20,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":1.1247,
+    "full_max_dd":-0.1295,
+    "oos_sharpe":0.4651,
+    "oos_max_dd":-0.107356,
+    "oos_cagr":0.050312
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":40,
+      "vol_target":0.08,
+      "cost_bp":8
+    },
+    "full_sharpe":1.1498,
+    "full_max_dd":-0.105517,
+    "oos_sharpe":0.462,
+    "oos_max_dd":-0.072397,
+    "oos_cagr":0.03593
   },
   {
     "asset":"IMOEXF",
@@ -705,53 +579,53 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":-0.393,
+    "full_sharpe":-0.3725,
     "full_max_dd":-0.509907,
-    "oos_sharpe":0.3963,
+    "oos_sharpe":0.4463,
     "oos_max_dd":-0.213609,
-    "oos_cagr":0.066089
+    "oos_cagr":0.078243
   },
   {
-    "asset":"CNYRUBF",
+    "asset":"USDRUBF",
     "family":"momentum",
     "params":{
-      "lookback":15,
-      "vol_target":0.08,
+      "lookback":40,
+      "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.3005,
-    "full_max_dd":-0.190354,
-    "oos_sharpe":0.3745,
-    "oos_max_dd":-0.094621,
-    "oos_cagr":0.02886
+    "full_sharpe":1.1255,
+    "full_max_dd":-0.150859,
+    "oos_sharpe":0.4438,
+    "oos_max_dd":-0.10248,
+    "oos_cagr":0.046673
   },
   {
-    "asset":"CNYRUBF",
+    "asset":"USDRUBF",
     "family":"momentum",
     "params":{
       "lookback":25,
-      "vol_target":0.08,
+      "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":1.2128,
-    "full_max_dd":-0.093591,
-    "oos_sharpe":0.3405,
-    "oos_max_dd":-0.093591,
-    "oos_cagr":0.025833
+    "full_sharpe":0.6771,
+    "full_max_dd":-0.238884,
+    "oos_sharpe":0.4405,
+    "oos_max_dd":-0.106022,
+    "oos_cagr":0.051631
   },
   {
-    "asset":"CNYRUBF",
+    "asset":"USDRUBF",
     "family":"momentum",
     "params":{
-      "lookback":15,
+      "lookback":40,
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.2946,
-    "full_max_dd":-0.226008,
-    "oos_sharpe":0.3182,
-    "oos_max_dd":-0.117405,
-    "oos_cagr":0.028235
+    "full_sharpe":1.1349,
+    "full_max_dd":-0.130517,
+    "oos_sharpe":0.4272,
+    "oos_max_dd":-0.089217,
+    "oos_cagr":0.039423
   },
   {
     "asset":"IMOEXF",
@@ -761,67 +635,67 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.5095,
+    "full_sharpe":0.5288,
     "full_max_dd":-0.309831,
-    "oos_sharpe":0.3108,
+    "oos_sharpe":0.3906,
     "oos_max_dd":-0.309831,
-    "oos_cagr":0.045791
+    "oos_cagr":0.064834
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":40,
+      "vol_target":null,
+      "cost_bp":8
+    },
+    "full_sharpe":0.6513,
+    "full_max_dd":-0.328241,
+    "oos_sharpe":0.3782,
+    "oos_max_dd":-0.113747,
+    "oos_cagr":0.042842
   },
   {
     "asset":"CNYRUBF",
     "family":"momentum",
     "params":{
-      "lookback":25,
-      "vol_target":0.1,
+      "lookback":20,
+      "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":1.1978,
-    "full_max_dd":-0.114249,
-    "oos_sharpe":0.3066,
-    "oos_max_dd":-0.114249,
-    "oos_cagr":0.026958
+    "full_sharpe":0.9358,
+    "full_max_dd":-0.165655,
+    "oos_sharpe":0.3702,
+    "oos_max_dd":-0.122505,
+    "oos_cagr":0.043552
   },
   {
-    "asset":"CNYRUBF",
+    "asset":"USDRUBF",
     "family":"momentum",
     "params":{
       "lookback":15,
-      "vol_target":0.12,
+      "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.2515,
-    "full_max_dd":-0.253252,
-    "oos_sharpe":0.2949,
-    "oos_max_dd":-0.135899,
-    "oos_cagr":0.028865
+    "full_sharpe":0.1421,
+    "full_max_dd":-0.362301,
+    "oos_sharpe":0.3512,
+    "oos_max_dd":-0.144544,
+    "oos_cagr":0.039208
   },
   {
-    "asset":"CNYRUBF",
+    "asset":"USDRUBF",
     "family":"momentum",
     "params":{
-      "lookback":30,
+      "lookback":15,
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":0.8539,
-    "full_max_dd":-0.127824,
-    "oos_sharpe":0.2945,
-    "oos_max_dd":-0.127824,
-    "oos_cagr":0.021766
-  },
-  {
-    "asset":"CNYRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":25,
-      "vol_target":0.12,
-      "cost_bp":8
-    },
-    "full_sharpe":1.1711,
-    "full_max_dd":-0.131294,
-    "oos_sharpe":0.2741,
-    "oos_max_dd":-0.131294,
-    "oos_cagr":0.026248
+    "full_sharpe":0.675,
+    "full_max_dd":-0.152499,
+    "oos_sharpe":0.3441,
+    "oos_max_dd":-0.095666,
+    "oos_cagr":0.025855
   },
   {
     "asset":"IMOEXF",
@@ -831,123 +705,137 @@
       "slow":200,
       "cost_bp":8
     },
-    "full_sharpe":-0.5096,
+    "full_sharpe":-0.4877,
     "full_max_dd":-0.47727,
-    "oos_sharpe":0.2552,
+    "oos_sharpe":0.3353,
     "oos_max_dd":-0.24169,
-    "oos_cagr":0.032781
+    "oos_cagr":0.051588
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":15,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":0.6381,
+    "full_max_dd":-0.190847,
+    "oos_sharpe":0.3213,
+    "oos_max_dd":-0.131462,
+    "oos_cagr":0.031704
   },
   {
     "asset":"CNYRUBF",
     "family":"momentum",
     "params":{
       "lookback":15,
-      "vol_target":null,
+      "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":-0.4173,
-    "full_max_dd":-0.494006,
-    "oos_sharpe":0.2352,
-    "oos_max_dd":-0.158555,
-    "oos_cagr":0.023668
+    "full_sharpe":0.2947,
+    "full_max_dd":-0.190354,
+    "oos_sharpe":0.3204,
+    "oos_max_dd":-0.094621,
+    "oos_cagr":0.02409
   },
   {
-    "asset":"CNYRUBF",
+    "asset":"USDRUBF",
     "family":"momentum",
     "params":{
-      "lookback":30,
+      "lookback":15,
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.8373,
-    "full_max_dd":-0.15602,
-    "oos_sharpe":0.2279,
-    "oos_max_dd":-0.15602,
-    "oos_cagr":0.018521
+    "full_sharpe":0.6737,
+    "full_max_dd":-0.171696,
+    "oos_sharpe":0.3115,
+    "oos_max_dd":-0.117051,
+    "oos_cagr":0.027251
   },
   {
     "asset":"CNYRUBF",
     "family":"momentum",
     "params":{
       "lookback":25,
-      "vol_target":null,
-      "cost_bp":8
-    },
-    "full_sharpe":1.0803,
-    "full_max_dd":-0.190203,
-    "oos_sharpe":0.2108,
-    "oos_max_dd":-0.145992,
-    "oos_cagr":0.020094
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":10,
-      "vol_target":null,
-      "cost_bp":8
-    },
-    "full_sharpe":0.4117,
-    "full_max_dd":-0.272291,
-    "oos_sharpe":0.207,
-    "oos_max_dd":-0.147277,
-    "oos_cagr":0.019079
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":10,
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":1.0944,
-    "full_max_dd":-0.094748,
-    "oos_sharpe":0.1966,
-    "oos_max_dd":-0.094748,
-    "oos_cagr":0.013151
+    "full_sharpe":1.2024,
+    "full_max_dd":-0.093591,
+    "oos_sharpe":0.2729,
+    "oos_max_dd":-0.093591,
+    "oos_cagr":0.019911
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":15,
+      "vol_target":0.1,
+      "cost_bp":8
+    },
+    "full_sharpe":0.2898,
+    "full_max_dd":-0.226008,
+    "oos_sharpe":0.2663,
+    "oos_max_dd":-0.117405,
+    "oos_cagr":0.022654
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":25,
+      "vol_target":0.1,
+      "cost_bp":8
+    },
+    "full_sharpe":1.1891,
+    "full_max_dd":-0.114249,
+    "oos_sharpe":0.2437,
+    "oos_max_dd":-0.114249,
+    "oos_cagr":0.020217
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":15,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":0.2472,
+    "full_max_dd":-0.253252,
+    "oos_sharpe":0.2431,
+    "oos_max_dd":-0.135899,
+    "oos_cagr":0.022407
   },
   {
     "asset":"CNYRUBF",
     "family":"momentum",
     "params":{
       "lookback":30,
-      "vol_target":0.12,
+      "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":0.8266,
-    "full_max_dd":-0.177072,
-    "oos_sharpe":0.1884,
-    "oos_max_dd":-0.177072,
-    "oos_cagr":0.015629
+    "full_sharpe":0.8478,
+    "full_max_dd":-0.127824,
+    "oos_sharpe":0.2402,
+    "oos_max_dd":-0.127824,
+    "oos_cagr":0.017029
   },
   {
     "asset":"CNYRUBF",
     "family":"momentum",
     "params":{
-      "lookback":40,
-      "vol_target":0.08,
+      "lookback":25,
+      "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.619,
-    "full_max_dd":-0.162779,
-    "oos_sharpe":0.1709,
-    "oos_max_dd":-0.113334,
-    "oos_cagr":0.011041
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":10,
-      "vol_target":0.1,
-      "cost_bp":8
-    },
-    "full_sharpe":1.0527,
-    "full_max_dd":-0.115921,
-    "oos_sharpe":0.165,
-    "oos_max_dd":-0.115921,
-    "oos_cagr":0.011816
+    "full_sharpe":1.1634,
+    "full_max_dd":-0.131294,
+    "oos_sharpe":0.2128,
+    "oos_max_dd":-0.131294,
+    "oos_cagr":0.018641
   },
   {
     "asset":"CNYRUBF",
@@ -957,11 +845,109 @@
       "slow":80,
       "cost_bp":8
     },
-    "full_sharpe":0.7905,
+    "full_sharpe":0.7937,
     "full_max_dd":-0.174962,
-    "oos_sharpe":0.1644,
+    "oos_sharpe":0.2106,
     "oos_max_dd":-0.174962,
-    "oos_cagr":0.013388
+    "oos_cagr":0.020059
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":15,
+      "vol_target":null,
+      "cost_bp":8
+    },
+    "full_sharpe":-0.4201,
+    "full_max_dd":-0.494006,
+    "oos_sharpe":0.1894,
+    "oos_max_dd":-0.158555,
+    "oos_cagr":0.017003
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":30,
+      "vol_target":0.1,
+      "cost_bp":8
+    },
+    "full_sharpe":0.8321,
+    "full_max_dd":-0.15602,
+    "oos_sharpe":0.1758,
+    "oos_max_dd":-0.15602,
+    "oos_cagr":0.012993
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":25,
+      "vol_target":null,
+      "cost_bp":8
+    },
+    "full_sharpe":1.0745,
+    "full_max_dd":-0.190203,
+    "oos_sharpe":0.1568,
+    "oos_max_dd":-0.145992,
+    "oos_cagr":0.012294
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":30,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":0.822,
+    "full_max_dd":-0.177072,
+    "oos_sharpe":0.1364,
+    "oos_max_dd":-0.177072,
+    "oos_cagr":0.009253
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":10,
+      "vol_target":null,
+      "cost_bp":8
+    },
+    "full_sharpe":0.4067,
+    "full_max_dd":-0.272291,
+    "oos_sharpe":0.1273,
+    "oos_max_dd":-0.147277,
+    "oos_cagr":0.008118
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":40,
+      "vol_target":0.08,
+      "cost_bp":8
+    },
+    "full_sharpe":0.6091,
+    "full_max_dd":-0.162779,
+    "oos_sharpe":0.1033,
+    "oos_max_dd":-0.113334,
+    "oos_cagr":0.005204
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":10,
+      "vol_target":0.08,
+      "cost_bp":8
+    },
+    "full_sharpe":1.0845,
+    "full_max_dd":-0.094748,
+    "oos_sharpe":0.0948,
+    "oos_max_dd":-0.094748,
+    "oos_cagr":0.004459
   },
   {
     "asset":"USDRUBF",
@@ -971,11 +957,25 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.9912,
+    "full_sharpe":0.984,
     "full_max_dd":-0.131755,
-    "oos_sharpe":0.1605,
+    "oos_sharpe":0.0698,
     "oos_max_dd":-0.131755,
-    "oos_cagr":0.012121
+    "oos_cagr":0.001234
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":10,
+      "vol_target":0.1,
+      "cost_bp":8
+    },
+    "full_sharpe":1.0445,
+    "full_max_dd":-0.115921,
+    "oos_sharpe":0.0663,
+    "oos_max_dd":-0.115921,
+    "oos_cagr":0.001524
   },
   {
     "asset":"CNYRUBF",
@@ -985,11 +985,11 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.6054,
+    "full_sharpe":0.5972,
     "full_max_dd":-0.189015,
-    "oos_sharpe":0.0944,
+    "oos_sharpe":0.0313,
     "oos_max_dd":-0.138635,
-    "oos_cagr":0.004429
+    "oos_cagr":-0.002164
   },
   {
     "asset":"CNYRUBF",
@@ -999,11 +999,25 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.589,
+    "full_sharpe":0.5856,
     "full_max_dd":-0.229612,
-    "oos_sharpe":0.051,
+    "oos_sharpe":0.005,
     "oos_max_dd":-0.197167,
-    "oos_cagr":-0.002811
+    "oos_cagr":-0.009305
+  },
+  {
+    "asset":"IMOEXF",
+    "family":"momentum",
+    "params":{
+      "lookback":10,
+      "vol_target":null,
+      "cost_bp":8
+    },
+    "full_sharpe":-0.3828,
+    "full_max_dd":-0.482613,
+    "oos_sharpe":-0.0061,
+    "oos_max_dd":-0.253514,
+    "oos_cagr":-0.026272
   },
   {
     "asset":"CNYRUBF",
@@ -1013,25 +1027,11 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.6016,
+    "full_sharpe":0.5942,
     "full_max_dd":-0.201707,
-    "oos_sharpe":0.047,
+    "oos_sharpe":-0.0144,
     "oos_max_dd":-0.157543,
-    "oos_cagr":-0.001626
-  },
-  {
-    "asset":"CNYRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":10,
-      "vol_target":0.08,
-      "cost_bp":8
-    },
-    "full_sharpe":0.6555,
-    "full_max_dd":-0.107649,
-    "oos_sharpe":-0.0532,
-    "oos_max_dd":-0.106866,
-    "oos_cagr":-0.008212
+    "oos_cagr":-0.009027
   },
   {
     "asset":"IMOEXF",
@@ -1041,25 +1041,38 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.4493,
+    "full_sharpe":0.4687,
     "full_max_dd":-0.3522,
-    "oos_sharpe":-0.077,
+    "oos_sharpe":-0.0262,
     "oos_max_dd":-0.3522,
-    "oos_cagr":-0.041685
+    "oos_cagr":-0.03076
   },
   {
-    "asset":"IMOEXF",
+    "asset":"CNYRUBF",
     "family":"momentum",
     "params":{
       "lookback":10,
-      "vol_target":null,
+      "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":-0.4032,
-    "full_max_dd":-0.482613,
-    "oos_sharpe":-0.0868,
-    "oos_max_dd":-0.253514,
-    "oos_cagr":-0.043686
+    "full_sharpe":0.6455,
+    "full_max_dd":-0.107649,
+    "oos_sharpe":-0.1206,
+    "oos_max_dd":-0.107336,
+    "oos_cagr":-0.013937
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"donchian",
+    "params":{
+      "window":20,
+      "cost_bp":8
+    },
+    "full_sharpe":0.6007,
+    "full_max_dd":-0.203344,
+    "oos_sharpe":-0.1537,
+    "oos_max_dd":-0.193349,
+    "oos_cagr":-0.031475
   },
   {
     "asset":"CNYRUBF",
@@ -1069,11 +1082,25 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.3757,
+    "full_sharpe":0.3701,
     "full_max_dd":-0.216641,
-    "oos_sharpe":-0.1072,
+    "oos_sharpe":-0.1614,
     "oos_max_dd":-0.19807,
-    "oos_cagr":-0.025007
+    "oos_cagr":-0.032462
+  },
+  {
+    "asset":"IMOEXF",
+    "family":"momentum",
+    "params":{
+      "lookback":10,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":-0.3834,
+    "full_max_dd":-0.299736,
+    "oos_sharpe":-0.1704,
+    "oos_max_dd":-0.125898,
+    "oos_cagr":-0.02891
   },
   {
     "asset":"CNYRUBF",
@@ -1083,38 +1110,11 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.6152,
+    "full_sharpe":0.607,
     "full_max_dd":-0.142805,
-    "oos_sharpe":-0.112,
+    "oos_sharpe":-0.175,
     "oos_max_dd":-0.132342,
-    "oos_cagr":-0.017082
-  },
-  {
-    "asset":"CNYRUBF",
-    "family":"donchian",
-    "params":{
-      "window":20,
-      "cost_bp":8
-    },
-    "full_sharpe":0.5975,
-    "full_max_dd":-0.203344,
-    "oos_sharpe":-0.1317,
-    "oos_max_dd":-0.193349,
-    "oos_cagr":-0.028473
-  },
-  {
-    "asset":"CNYRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":10,
-      "vol_target":0.12,
-      "cost_bp":8
-    },
-    "full_sharpe":0.5355,
-    "full_max_dd":-0.177095,
-    "oos_sharpe":-0.1483,
-    "oos_max_dd":-0.155033,
-    "oos_cagr":-0.025109
+    "oos_cagr":-0.023534
   },
   {
     "asset":"CNYRUBF",
@@ -1124,11 +1124,67 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.2035,
+    "full_sharpe":0.1985,
     "full_max_dd":-0.267127,
-    "oos_sharpe":-0.1489,
+    "oos_sharpe":-0.2028,
     "oos_max_dd":-0.181702,
-    "oos_cagr":-0.030945
+    "oos_cagr":-0.038355
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":10,
+      "vol_target":0.12,
+      "cost_bp":8
+    },
+    "full_sharpe":0.5281,
+    "full_max_dd":-0.177095,
+    "oos_sharpe":-0.2097,
+    "oos_max_dd":-0.155033,
+    "oos_cagr":-0.032335
+  },
+  {
+    "asset":"IMOEXF",
+    "family":"momentum",
+    "params":{
+      "lookback":10,
+      "vol_target":0.08,
+      "cost_bp":8
+    },
+    "full_sharpe":-0.4046,
+    "full_max_dd":-0.214299,
+    "oos_sharpe":-0.2249,
+    "oos_max_dd":-0.085321,
+    "oos_cagr":-0.023107
+  },
+  {
+    "asset":"IMOEXF",
+    "family":"momentum",
+    "params":{
+      "lookback":10,
+      "vol_target":0.1,
+      "cost_bp":8
+    },
+    "full_sharpe":-0.4058,
+    "full_max_dd":-0.261622,
+    "oos_sharpe":-0.231,
+    "oos_max_dd":-0.105781,
+    "oos_cagr":-0.030499
+  },
+  {
+    "asset":"USDRUBF",
+    "family":"momentum",
+    "params":{
+      "lookback":60,
+      "vol_target":0.08,
+      "cost_bp":8
+    },
+    "full_sharpe":0.7107,
+    "full_max_dd":-0.11305,
+    "oos_sharpe":-0.2483,
+    "oos_max_dd":-0.11305,
+    "oos_cagr":-0.02419
   },
   {
     "asset":"CNYRUBF",
@@ -1138,39 +1194,11 @@
       "slow":40,
       "cost_bp":8
     },
-    "full_sharpe":0.3475,
+    "full_sharpe":0.3441,
     "full_max_dd":-0.239855,
-    "oos_sharpe":-0.2335,
+    "oos_sharpe":-0.2795,
     "oos_max_dd":-0.209462,
-    "oos_cagr":-0.042667
-  },
-  {
-    "asset":"IMOEXF",
-    "family":"momentum",
-    "params":{
-      "lookback":10,
-      "vol_target":0.12,
-      "cost_bp":8
-    },
-    "full_sharpe":-0.4067,
-    "full_max_dd":-0.299736,
-    "oos_sharpe":-0.273,
-    "oos_max_dd":-0.125898,
-    "oos_cagr":-0.041266
-  },
-  {
-    "asset":"IMOEXF",
-    "family":"momentum",
-    "params":{
-      "lookback":10,
-      "vol_target":0.08,
-      "cost_bp":8
-    },
-    "full_sharpe":-0.4269,
-    "full_max_dd":-0.214299,
-    "oos_sharpe":-0.3241,
-    "oos_max_dd":-0.085321,
-    "oos_cagr":-0.031441
+    "oos_cagr":-0.048901
   },
   {
     "asset":"USDRUBF",
@@ -1180,39 +1208,11 @@
       "slow":200,
       "cost_bp":8
     },
-    "full_sharpe":0.0079,
+    "full_sharpe":0.0016,
     "full_max_dd":-0.331726,
-    "oos_sharpe":-0.3281,
+    "oos_sharpe":-0.2888,
     "oos_max_dd":-0.217212,
-    "oos_cagr":-0.052175
-  },
-  {
-    "asset":"IMOEXF",
-    "family":"momentum",
-    "params":{
-      "lookback":10,
-      "vol_target":0.1,
-      "cost_bp":8
-    },
-    "full_sharpe":-0.4285,
-    "full_max_dd":-0.261622,
-    "oos_sharpe":-0.3305,
-    "oos_max_dd":-0.105781,
-    "oos_cagr":-0.040822
-  },
-  {
-    "asset":"USDRUBF",
-    "family":"momentum",
-    "params":{
-      "lookback":60,
-      "vol_target":0.08,
-      "cost_bp":8
-    },
-    "full_sharpe":0.7018,
-    "full_max_dd":-0.11305,
-    "oos_sharpe":-0.3531,
-    "oos_max_dd":-0.11305,
-    "oos_cagr":-0.032883
+    "oos_cagr":-0.046984
   },
   {
     "asset":"USDRUBF",
@@ -1222,11 +1222,11 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.6837,
+    "full_sharpe":0.691,
     "full_max_dd":-0.135269,
-    "oos_sharpe":-0.3995,
+    "oos_sharpe":-0.3007,
     "oos_max_dd":-0.135269,
-    "oos_cagr":-0.045653
+    "oos_cagr":-0.035703
   },
   {
     "asset":"USDRUBF",
@@ -1236,25 +1236,11 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.6778,
+    "full_sharpe":0.6843,
     "full_max_dd":-0.150178,
-    "oos_sharpe":-0.4145,
+    "oos_sharpe":-0.3245,
     "oos_max_dd":-0.150178,
-    "oos_cagr":-0.055043
-  },
-  {
-    "asset":"IMOEXF",
-    "family":"sma",
-    "params":{
-      "fast":30,
-      "slow":120,
-      "cost_bp":8
-    },
-    "full_sharpe":-0.5184,
-    "full_max_dd":-0.436785,
-    "oos_sharpe":-0.442,
-    "oos_max_dd":-0.283149,
-    "oos_cagr":-0.11687
+    "oos_cagr":-0.044689
   },
   {
     "asset":"USDRUBF",
@@ -1264,24 +1250,11 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.536,
+    "full_sharpe":0.5414,
     "full_max_dd":-0.182167,
-    "oos_sharpe":-0.443,
+    "oos_sharpe":-0.3639,
     "oos_max_dd":-0.182167,
-    "oos_cagr":-0.067045
-  },
-  {
-    "asset":"IMOEXF",
-    "family":"donchian",
-    "params":{
-      "window":55,
-      "cost_bp":8
-    },
-    "full_sharpe":-0.4755,
-    "full_max_dd":-0.456887,
-    "oos_sharpe":-0.5569,
-    "oos_max_dd":-0.263577,
-    "oos_cagr":-0.139492
+    "oos_cagr":-0.056822
   },
   {
     "asset":"USDRUBF",
@@ -1291,11 +1264,38 @@
       "slow":80,
       "cost_bp":8
     },
-    "full_sharpe":0.4837,
+    "full_sharpe":0.4891,
     "full_max_dd":-0.23264,
-    "oos_sharpe":-0.5634,
+    "oos_sharpe":-0.4843,
     "oos_max_dd":-0.23264,
-    "oos_cagr":-0.081944
+    "oos_cagr":-0.071885
+  },
+  {
+    "asset":"IMOEXF",
+    "family":"sma",
+    "params":{
+      "fast":30,
+      "slow":120,
+      "cost_bp":8
+    },
+    "full_sharpe":-0.538,
+    "full_max_dd":-0.442366,
+    "oos_sharpe":-0.4921,
+    "oos_max_dd":-0.290253,
+    "oos_cagr":-0.126995
+  },
+  {
+    "asset":"IMOEXF",
+    "family":"donchian",
+    "params":{
+      "window":55,
+      "cost_bp":8
+    },
+    "full_sharpe":-0.495,
+    "full_max_dd":-0.462269,
+    "oos_sharpe":-0.6067,
+    "oos_max_dd":-0.270875,
+    "oos_cagr":-0.149358
   },
   {
     "asset":"CNYRUBF",
@@ -1305,11 +1305,11 @@
       "vol_target":0.08,
       "cost_bp":8
     },
-    "full_sharpe":0.6057,
+    "full_sharpe":0.6112,
     "full_max_dd":-0.144949,
-    "oos_sharpe":-0.7606,
+    "oos_sharpe":-0.7664,
     "oos_max_dd":-0.144949,
-    "oos_cagr":-0.066772
+    "oos_cagr":-0.067225
   },
   {
     "asset":"CNYRUBF",
@@ -1319,11 +1319,25 @@
       "vol_target":0.1,
       "cost_bp":8
     },
-    "full_sharpe":0.5941,
+    "full_sharpe":0.5987,
     "full_max_dd":-0.176114,
-    "oos_sharpe":-0.8593,
+    "oos_sharpe":-0.8701,
     "oos_max_dd":-0.176114,
-    "oos_cagr":-0.091266
+    "oos_cagr":-0.092266
+  },
+  {
+    "asset":"CNYRUBF",
+    "family":"sma",
+    "params":{
+      "fast":30,
+      "slow":120,
+      "cost_bp":8
+    },
+    "full_sharpe":-0.2972,
+    "full_max_dd":-0.409399,
+    "oos_sharpe":-0.9523,
+    "oos_max_dd":-0.295305,
+    "oos_cagr":-0.135008
   },
   {
     "asset":"CNYRUBF",
@@ -1333,25 +1347,11 @@
       "vol_target":0.12,
       "cost_bp":8
     },
-    "full_sharpe":0.5925,
+    "full_sharpe":0.5966,
     "full_max_dd":-0.204176,
-    "oos_sharpe":-0.9398,
+    "oos_sharpe":-0.9549,
     "oos_max_dd":-0.204176,
-    "oos_cagr":-0.114731
-  },
-  {
-    "asset":"CNYRUBF",
-    "family":"sma",
-    "params":{
-      "fast":30,
-      "slow":120,
-      "cost_bp":8
-    },
-    "full_sharpe":-0.2937,
-    "full_max_dd":-0.409399,
-    "oos_sharpe":-0.9736,
-    "oos_max_dd":-0.295305,
-    "oos_cagr":-0.137705
+    "oos_cagr":-0.116302
   },
   {
     "asset":"USDRUBF",
@@ -1361,11 +1361,11 @@
       "slow":120,
       "cost_bp":8
     },
-    "full_sharpe":0.188,
+    "full_sharpe":0.182,
     "full_max_dd":-0.406264,
-    "oos_sharpe":-1.0291,
+    "oos_sharpe":-0.9911,
     "oos_max_dd":-0.27414,
-    "oos_cagr":-0.137825
+    "oos_cagr":-0.133103
   },
   {
     "asset":"CNYRUBF",
@@ -1375,11 +1375,11 @@
       "vol_target":null,
       "cost_bp":8
     },
-    "full_sharpe":0.5791,
+    "full_sharpe":0.5824,
     "full_max_dd":-0.266434,
-    "oos_sharpe":-1.1203,
+    "oos_sharpe":-1.1345,
     "oos_max_dd":-0.266434,
-    "oos_cagr":-0.156392
+    "oos_cagr":-0.158045
   },
   {
     "asset":"CNYRUBF",
@@ -1388,11 +1388,11 @@
       "window":55,
       "cost_bp":8
     },
-    "full_sharpe":0.1712,
+    "full_sharpe":0.1747,
     "full_max_dd":-0.310079,
-    "oos_sharpe":-1.3207,
+    "oos_sharpe":-1.2752,
     "oos_max_dd":-0.300605,
-    "oos_cagr":-0.179464
+    "oos_cagr":-0.174063
   },
   {
     "asset":"USDRUBF",
@@ -1401,11 +1401,11 @@
       "window":55,
       "cost_bp":8
     },
-    "full_sharpe":0.3214,
+    "full_sharpe":0.3273,
     "full_max_dd":-0.293107,
-    "oos_sharpe":-1.3877,
+    "oos_sharpe":-1.3098,
     "oos_max_dd":-0.277364,
-    "oos_cagr":-0.17848
+    "oos_cagr":-0.169478
   },
   {
     "asset":"CNYRUBF",
@@ -1415,10 +1415,10 @@
       "slow":200,
       "cost_bp":8
     },
-    "full_sharpe":-0.7444,
+    "full_sharpe":-0.7479,
     "full_max_dd":-0.555469,
-    "oos_sharpe":-1.9339,
+    "oos_sharpe":-1.9129,
     "oos_max_dd":-0.367484,
-    "oos_cagr":-0.246554
+    "oos_cagr":-0.244198
   }
 ]
